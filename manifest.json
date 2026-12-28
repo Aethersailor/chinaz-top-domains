@@ -1,52 +1,52 @@
 {
   "schema_version": 1,
   "tool_version": "0.1.4",
-  "generated_at": "2026-12-17T19:59:46.662411+00:00",
+  "generated_at": "2026-12-28T21:57:36.305480+00:00",
   "source": "https://top.chinaz.com/all/",
-  "source_updated_at": "2026-12-13",
+  "source_updated_at": "2026-12-20",
   "source_update_dates": [
-    "2026-12-13"
+    "2026-12-20"
   ],
   "source_entries": 103708,
   "parsed_source_entries": 103700,
   "filtered_source_entries": [
     {
-      "source_rank": 58466,
+      "source_rank": 58363,
       "hostname": "%E5%8C%97%E9%BE%99%E4%B8%AD%E7%BD%91.%E7%BD%91%E5%9D%80",
       "reason": "non_registrable_domain"
     },
     {
-      "source_rank": 68762,
+      "source_rank": 68557,
       "hostname": "gov.cn",
       "reason": "non_registrable_domain"
     },
     {
-      "source_rank": 69046,
+      "source_rank": 68627,
       "hostname": "edu.cn",
       "reason": "non_registrable_domain"
     },
     {
-      "source_rank": 98824,
-      "hostname": "210.42.121.241",
-      "reason": "ip_address"
-    },
-    {
-      "source_rank": 101048,
-      "hostname": "jx.cn",
-      "reason": "non_registrable_domain"
-    },
-    {
-      "source_rank": 101057,
+      "source_rank": 77191,
       "hostname": "net.cn",
       "reason": "non_registrable_domain"
     },
     {
-      "source_rank": 101091,
+      "source_rank": 98991,
+      "hostname": "210.42.121.241",
+      "reason": "ip_address"
+    },
+    {
+      "source_rank": 101976,
+      "hostname": "jx.cn",
+      "reason": "non_registrable_domain"
+    },
+    {
+      "source_rank": 102336,
       "hostname": "nx.cn",
       "reason": "non_registrable_domain"
     },
     {
-      "source_rank": 102153,
+      "source_rank": 102733,
       "hostname": "183.136.132.24",
       "reason": "ip_address"
     }
@@ -59,29 +59,29 @@
       "requested": 500,
       "actual": 500,
       "complete": true,
-      "sha256": "6ea3523614fd79fe1e83dff330463530677da4ac24fd194b3d57d92b5608c8f6"
+      "sha256": "2454620b01104a4cd1d8b5ed7b5ab6950fc2f9ba86138125cba781df448de068"
     },
     "top10000.txt": {
       "requested": 10000,
       "actual": 10000,
       "complete": true,
-      "sha256": "25b5d839ea1c204db1115d63b637cf99955f4fa1e2d98a297a14bbfb6bfe54d5"
+      "sha256": "011f959445c3fd24206ff4321ba1d640d9d0ae951494a24179cb248b35dabe2a"
     },
     "top100000.txt": {
       "requested": 100000,
       "actual": 88673,
       "complete": false,
-      "sha256": "a143950e742e28e331f2625483e7b8f476b1b43b6430605fe3e12edf90ae82b2"
+      "sha256": "56528d03db69abcb5c61e66e7435c4f547c70a0d89a497b0fd4829f1086f9a29"
     }
   },
   "all": {
     "file": "all.txt",
     "actual": 88673,
-    "sha256": "a143950e742e28e331f2625483e7b8f476b1b43b6430605fe3e12edf90ae82b2"
+    "sha256": "56528d03db69abcb5c61e66e7435c4f547c70a0d89a497b0fd4829f1086f9a29"
   },
   "ranking": {
     "file": "ranking.csv",
     "rows": 88673,
-    "sha256": "bb649f23cfdda356f53a3e15cda64b974d96394220635da85a8c966f434725f2"
+    "sha256": "7107060d7c5ff7f3905d54e553d0feddc611461158e07ff506d77cf70f744287"
   }
 }
